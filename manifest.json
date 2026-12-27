@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "xbox-360",
+  "name": "Xbox 360 Blades",
+  "version": "1.0.0",
+  "description": "The original Xbox 360 dashboard, 2005 to 2008: silver blades, the green Games blade as header and selected row, and controller-button window controls.",
+  "author": "Cristi Cretu",
+  "icon": "columns-02",
+  "skin": "skin.json",
+  "permissions": []
+}
